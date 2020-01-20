@@ -1,6 +1,4 @@
-汉语终极记录方式-拼文-学习网站- 汉语新书写语
-
-言拼文简介：
+拼文简介：
 
 以前汉文表达方式是：声音-图形-声音记录。现在是：声音-声音记录。少了图像更科学，更不费脑，学习更快，记录更敏捷。适合任何学习过拼音的人。有一定英语基础的人学习也很简单。
 应用领域：
@@ -54,8 +52,12 @@ n对应国际音标发音n.
 
 有字类发音及拼写：yiur
 
+11.拼音c要写作ci
 
-11.语句语法要求：
+春：ciun. 蠢：ciunr
+
+
+12.语句语法要求：
 
 拼文词元素要连写不能有空格。
 拼文句词间要有空格。
@@ -78,9 +80,9 @@ n对应国际音标发音n.
 拼文发音依照国际音标发音，书写与国际音标对应关系：
 i:i
 z:zi
-c:es 发音要短促
+c:ci
 s:s
-r:re
+r:zr
 in:in 
 on:əon
 an:an
@@ -116,15 +118,43 @@ p:p
 q:tʃ
 h:h
 f:f
+
+
+
+例句：
+
+01:07 nir querdingv nirdr huar bur siv luanvsuo
+01:44 wor bur xiangxingv nir suodr
+02:28 nir nengr faxianv sengmingv yanrhuav guizrr cairguaiv
+03:08 errduo tongv tingv buv qingcur
+03:31 zengrmr meir yiur erv nei
+03:31 per siv wor famingrdr
+04:01 juyzranr yiur zrvmr gourpivdr tuidaor
+13:09 zrv grv dongxi taiv guiryiv
+15:20 zrenr jiur senghuov zaiv zrvgrv kuangjiav sangv
+16:39 worcaor nirdr niurpi haor yingv
+18:19 wor xiangxingv nir grv guir
+
+
 资源下载
 
 32万汉字词语转拼文资料:
 
 32万汉字词语转拼文.zip
-百度网盘下载：https://pan.baidu.com/s/1c-RrwgGuhiJBEWqc3QjqOA
+百度网盘下载：https://pan.baidu.com/s/1UG4ikAUUgxmZFa9FtZ352A
+
+提取码: 7w99
 
 追光阳工作室出品
 exgaya@gmail.com
 
 20190913版
+
+20191224版
+
+拼音c修正。
+
+
+
+
 
